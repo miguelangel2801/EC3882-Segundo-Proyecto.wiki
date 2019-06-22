@@ -59,7 +59,7 @@ Según como se encuentre un flag destinado al filtrado se filtrará o no la señ
 ## Filtrado
 Se realizó un filtro digital de orden 8, filtrado por ventana tipo Hamming, frecuencia de corte del filtro 500Hz
 La función que se utilizó para realizar el filtrado fue la siguiente: 
-~~~~ This is a piece of code in a block ~~~~ ``` 
+``` 
 char filtro(char fill[9],char b[9]){
 	 char y; int aux=0; int i;
 	 for(i=1;i<8;i++){
