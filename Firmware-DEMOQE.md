@@ -69,7 +69,7 @@ char filtro(char fill[9],char b[9]){
 	 y=aux/254;
 	 return y;
 }
-
+```
 ## Empaquetado y envío.
 Se empaquetan las lecturas de la siguiente forma
 Ya que enviamos cuatro señales el protocolo de comunicación fue el siguiente:
