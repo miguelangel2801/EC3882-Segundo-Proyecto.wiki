@@ -1,5 +1,5 @@
 El proyecto se dividió en tres partes:
-##-Canal de Adquisición:
+##Canal de Adquisición:
 #Micrófono
 ![](https://github.com/miguelangel2801/EC3882-Segundo-Proyecto/blob/master/canal1.JPG)
 
@@ -19,10 +19,10 @@ Ya que el sensor usado tiene salida digital, el canal del mismo sólo consistió
 
 #Pulsador
 Por motivos prácticoslas simulaciones del pulsador fueron hechas con los pulsadores disponibles en la tarjeta de desarrollo, por lo mismo no se incluyen circuitos de acondicionamiento para dicha señal.
-##-Diseño de Software en DEMOQE (Firmware)
+##Diseño de Software en DEMOQE (Firmware)
 
 El cual fue realizado en CodeWarrior usando lenguaje C, apoyándonos en la herramienta de Processor Expert, donde se facilita al usuario programar, ya que con unos pocos clicks realiza las inicializaciones pertinentes para los módulos de la tarjeta que se desean configurar.
 
-##-Diseño de Interfaz en Processing
+##Diseño de Interfaz en Processing
 
 Usando Processing 3 fue hecha la interfaz gráfica, la cual a través de comunicación serial, establece el enlace entre el microprocesador y la computadora donde recibe los datos obtenidos a través del sistema de sensores.
