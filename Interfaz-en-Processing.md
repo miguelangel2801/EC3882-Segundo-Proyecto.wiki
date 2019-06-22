@@ -11,10 +11,11 @@ La comunicación está configurada a 115200 Baudios, llegará cada 0,5ms un arre
 **0000D1000 A1[0-7] D2[07] A2[0-7] **
 
 Ya que enviamos cuatro señales el protocolo de comunicación fue el siguiente:
-D1 = pulsador
-D2 = UltraSonido
-A1 = Micrófono Filtrado (Dependerá de si está activado el filtro)
-A2 = Micrófono sin filtrar
+
+* D1 = pulsador
+* D2 = UltraSonido
+* A1 = Micrófono Filtrado (Dependerá de si está activado el filtro)
+* A2 = Micrófono sin filtrar
 
 ##  2. Almacenar:
 Se guarda lo que llega por puerto serial, en un arreglo de 2000 elementos que permitirá realizar la gráfica con precisión.
