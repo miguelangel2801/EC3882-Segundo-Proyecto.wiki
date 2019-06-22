@@ -75,7 +75,7 @@ char filtro(char fill[9],char b[9]){
 	 return y;
 }
 ```
-La misma recibe dos parámetros de entrada, fill[9] vendría siendo el arreglo que almacena los valores leídos de la entrada y b[9] sería el arreglo que contiene los coeficientes escalados que definen al filtro en cuestión.
+La misma recibe dos parámetros de entrada, fill[9] vendría siendo el arreglo que almacena los valores leídos de la entrada y b[9] sería el arreglo que contiene los coeficientes escalados que definen al filtro en cuestión. Dichos coeficientes fueron calculados gracias a la herramienta de diseño de filtros de MatLab
 
 Luego en el código se rota el arreglo que tiene los 9 valores del las lecturas con el siguiente código:
 ```c
