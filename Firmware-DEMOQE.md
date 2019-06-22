@@ -70,6 +70,16 @@ char filtro(char fill[9],char b[9]){
 	 return y;
 }
 ```
+La misma recibe dos parámetros de entrada, fill[9] vendría siendo el arreglo que almacena los valores leídos de la entrada y b[9] sería el arreglo que contiene los coeficientes escalados que definen al filtro en cuestión.
+
+Luego en el código se rota el arreglo que tiene los 9 valores del las lecturas con el siguiente código:
+```c
+for(n=ORDEN-1;n>0;n--){
+		fil[n]=fil[n-1];
+		};
+		fil[0]=leerADC8(var1);//último valor leído
+```
+Y así se realiza el filtrado efectivo de la señal
 ## Empaquetado y envío.
 Se empaquetan las lecturas de la siguiente forma
 Ya que enviamos cuatro señales el protocolo de comunicación fue el siguiente:
