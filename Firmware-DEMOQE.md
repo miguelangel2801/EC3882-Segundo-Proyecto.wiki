@@ -53,6 +53,11 @@ Este componente es utilizado para crear una interrupción y cambiar el flag que 
 * Pull resistor: Pull up or no pull
 * Interrupt service/event: Habilitado
 
+### TI1: TimeInterrupt
+Este componente es el encargado de interrumpir cada 0.5ms para realizar el muestreo:
+* Periodic Interrupt Source: RTCmod
+* Interrupt Period: 0.5ms
+
 ## Toma de Decisión 
 Según como se encuentre un flag destinado al filtrado se filtrará o no la señal analógica.
 
