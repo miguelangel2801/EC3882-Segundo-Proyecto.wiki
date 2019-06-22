@@ -2,4 +2,4 @@
 2. [Introducción](https://github.com/miguelangel2801/EC3882-Segundo-Proyecto/wiki/Introducci%C3%B3n)
 3. [Firmware](https://github.com/miguelangel2801/EC3882-Segundo-Proyecto/wiki/Firmware)
 4. [Interfaz en Processing](https://github.com/miguelangel2801/EC3882-Segundo-Proyecto/wiki/Interfaz-en-Processing)
-5. [Conclusiones](https://github.com/miguelangel2801/EC3882-Segundo-Proyecto/wiki/Conclusiones)
+
